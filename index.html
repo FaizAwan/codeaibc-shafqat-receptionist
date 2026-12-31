@@ -1,12 +1,172 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>This page has been removed.</title>
-<link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Receptionist for Companies — Answers Your Calls 24/7</title>
+<meta name="description" content="AI Receptionist answers your company calls 24/7, talks to customers in Urdu and English, notes orders and appointments, and sends the summary to you.">
+<style>
+:root{--bg:#0b1220;--card:#111a2e;--card2:#16233d;--text:#f3f6fc;--muted:#a9b6cc;--accent:#22c55e;--accent2:#38bdf8;--border:#24365a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--accent2)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{padding:22px 0;border-bottom:1px solid var(--border)}
+.logo{font-size:22px;font-weight:800}.logo span{color:var(--accent)}
+.hero{padding:64px 0 44px;text-align:center}
+.eyebrow{color:var(--accent2);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(32px,5vw,54px);line-height:1.12;margin:14px 0}
+.hero p{color:var(--muted);max-width:760px;margin:0 auto 26px;font-size:18px}
+.btn{display:inline-block;background:var(--accent);color:#04150a;font-weight:800;padding:14px 28px;border-radius:12px;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.btn.secondary{background:transparent;color:var(--accent2);border:1px solid var(--accent2)}
+section{padding:44px 0}h2{font-size:30px;margin-bottom:10px}.sub{color:var(--muted);margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:24px}
+.card h3{margin-bottom:8px;font-size:19px}.card p,.card li{color:var(--muted)}.card ul{padding-left:20px}
+.stepnum{display:inline-flex;width:38px;height:38px;border-radius:50%;background:var(--accent);color:#04150a;font-weight:900;align-items:center;justify-content:center;margin-bottom:12px}
+.price{margin-top:16px;font-weight:800}
+.callbox{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:22px}
+#chat{height:340px;overflow-y:auto;display:flex;flex-direction:column;gap:10px;padding:6px 2px 14px}
+.msg{max-width:82%;padding:11px 15px;border-radius:16px;white-space:pre-line}
+.ai{background:var(--card2);align-self:flex-start;border-bottom-left-radius:4px}
+.user{background:var(--accent);color:#04150a;align-self:flex-end;border-bottom-right-radius:4px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chip{background:transparent;color:var(--accent2);border:1px solid var(--accent2);border-radius:999px;padding:7px 14px;cursor:pointer;font-size:14px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+input{width:100%;background:#0d1628;color:var(--text);border:1px solid var(--border);border-radius:12px;padding:13px 15px;font-size:16px;font-family:inherit}
+#chatInput{flex:1;min-width:200px}
+label{display:block;margin:14px 0 6px;font-weight:700}
+.note{background:#16233d;border:1px solid var(--border);border-radius:12px;padding:14px 16px;color:var(--muted);margin-top:18px;font-size:15px}
+#voiceStatus{color:var(--accent2);font-weight:700;margin:10px 0;min-height:24px}
+details{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:700}details p{color:var(--muted);margin-top:8px}
+form.card{max-width:560px}#formMsg{margin-top:14px;color:var(--accent);font-weight:700}
+footer{border-top:1px solid var(--border);padding:28px 0;color:var(--muted);text-align:center}
+@media(max-width:560px){.msg{max-width:92%}}
+</style>
 </head>
 <body>
-<p>This page has been removed.</p>
+<header><div class="wrap"><div class="logo">AI <span>Receptionist</span></div></div></header>
+<div class="wrap">
+  <div class="hero">
+    <div class="eyebrow">For companies, restaurants, clinics and salons</div>
+    <h1>When your company gets a call, the AI Receptionist answers it</h1>
+    <p>Customers call your company number, the AI Receptionist picks up instantly, talks to them in Urdu or English, notes their order or appointment, and sends you the full summary. No missed calls, no lost customers — day or night.</p>
+    <a class="btn" href="#talk">Talk to the receptionist</a>
+    <a class="btn secondary" href="#book">Get it for my company</a>
+  </div>
+
+  <section>
+    <h2>How a call works</h2>
+    <p class="sub">From the customer's call to your summary, in four steps.</p>
+    <div class="grid">
+      <div class="card"><div class="stepnum">1</div><h3>Customer calls your number</h3><p>A customer dials your company number for an order, a booking, or a question.</p></div>
+      <div class="card"><div class="stepnum">2</div><h3>AI Receptionist answers</h3><p>The call is picked up instantly, 24/7 — even when your staff is busy, your shop is closed, or it is the middle of the night.</p></div>
+      <div class="card"><div class="stepnum">3</div><h3>It talks and notes everything</h3><p>It speaks Urdu and English, takes the order or appointment, and collects the customer's name, phone number and address.</p></div>
+      <div class="card"><div class="stepnum">4</div><h3>You get the summary</h3><p>After the call you receive a clear summary: what was ordered, the total, and how to reach the customer.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What it does for your company</h2>
+    <div class="grid">
+      <div class="card"><h3>Answers calls 24/7</h3><p>Every call is picked up instantly, so no customer hangs up unanswered and goes to a competitor.</p></div>
+      <div class="card"><h3>Notes orders &amp; appointments</h3><p>Items, quantities, totals, times and customer details are captured clearly — no more scribbled notes.</p></div>
+      <div class="card"><h3>Speaks Urdu and English</h3><p>Customers talk in the language they are comfortable with, and the receptionist replies the same way.</p></div>
+      <div class="card"><h3>Sends summary to the owner</h3><p>After each call you receive a tidy summary of what happened and what to do next.</p></div>
+    </div>
+  </section>
+
+  <section id="talk">
+    <h2>Talk to the receptionist now</h2>
+    <p class="sub">Press the microphone and speak, or type below. Example menu: Biryani Rs 350, Cold Drink Rs 100, Burger Rs 450, Pizza Rs 1,200, Fries Rs 200. Your company's real menu and services are added during setup.</p>
+    <div class="callbox">
+      <div id="chat" aria-live="polite"></div>
+      <div id="voiceStatus" role="status"></div>
+      <div class="chips">
+        <button class="chip" type="button" data-send="2 biryani + cold drink">2 biryani + cold drink</button>
+        <button class="chip" type="button" data-send="1 burger and 2 fries">1 burger and 2 fries</button>
+        <button class="chip" type="button" data-send="I want an appointment tomorrow">Book an appointment</button>
+      </div>
+      <div class="row">
+        <button class="btn" id="micBtn" type="button">🎙 Speak</button>
+        <input id="chatInput" type="text" placeholder="Or type here… e.g. 2 biryani + cold drink" autocomplete="off">
+        <button class="btn" id="sendBtn" type="button">Send</button>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Plans</h2>
+    <p class="sub">Pricing depends on your call volume and setup. Ask us for a quote.</p>
+    <div class="grid">
+      <div class="card"><h3>Starter</h3><p>For small shops getting started with call automation.</p><ul><li>24/7 call answering</li><li>Urdu and English support</li><li>Order and appointment notes</li><li>Email summary to owner</li></ul><div class="price">Contact for pricing</div></div>
+      <div class="card"><h3>Growth</h3><p>For busy restaurants and clinics with daily call flow.</p><ul><li>Everything in Starter</li><li>Priority call handling</li><li>Custom menu and services</li><li>Order summary on every call</li></ul><div class="price">Contact for pricing</div></div>
+      <div class="card"><h3>Business</h3><p>For multiple branches or high call volumes.</p><ul><li>Everything in Growth</li><li>Multiple business lines</li><li>Branch-wise summaries</li><li>Setup and training included</li></ul><div class="price">Contact for pricing</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <details><summary>How does it answer my company calls?</summary><p>Your company number is connected to the AI Receptionist during setup. When a customer calls that number, the receptionist answers, talks to the customer, notes the order or appointment, and sends you the summary.</p></details>
+    <details><summary>Which languages does it support?</summary><p>It speaks both Urdu and English. Customers can switch languages during the same call and it will follow.</p></details>
+    <details><summary>How is it set up for my company?</summary><p>During setup we learn your menu or services, your business hours and your rules, and connect your company number. Then the AI Receptionist starts answering calls for you.</p></details>
+    <details><summary>Can it take both orders and appointments?</summary><p>Yes. It notes orders with quantities and totals, and books appointments by collecting the customer's name, phone number and preferred time.</p></details>
+    <details><summary>How do I know what happened on each call?</summary><p>After every call you receive a summary with the items, total, customer name, phone number and delivery address or preferred time.</p></details>
+    <div class="note">Your real company number is connected during setup, so customers call your normal number and the AI Receptionist answers.</div>
+  </section>
+
+  <section id="book">
+    <h2>Get the AI Receptionist for your company</h2>
+    <p class="sub">Tell us where to reach you and we will set it up for your company.</p>
+    <form class="card" id="bookForm">
+      <label for="fName">Your name</label><input id="fName" required autocomplete="name">
+      <label for="fPhone">Phone number</label><input id="fPhone" required autocomplete="tel">
+      <label for="fBiz">Company name</label><input id="fBiz" required autocomplete="organization">
+      <div style="margin-top:20px"><button class="btn" type="submit">Request setup</button></div>
+      <div id="formMsg" role="status"></div>
+    </form>
+    <p style="margin-top:18px">Questions? Email us at <a href="mailto:aibcshafqat@gmail.com">aibcshafqat@gmail.com</a></p>
+  </section>
+</div>
+<footer><div class="wrap">AI Receptionist — answers your company calls 24/7 · <a href="mailto:aibcshafqat@gmail.com">aibcshafqat@gmail.com</a></div></footer>
+<script>
+"use strict";
+var MENU=[{key:"biryani",name:"Biryani",price:350},{key:"cold drink",name:"Cold Drink",price:100},{key:"burger",name:"Burger",price:450},{key:"pizza",name:"Pizza",price:1200},{key:"fries",name:"Fries",price:200}];
+var state={step:"order",items:[],total:0,name:"",phone:"",address:"",appointment:false};
+function parseOrder(text){var t=" "+text.toLowerCase().replace(/,/g," ")+" ";var found=[];MENU.forEach(function(item){var re=new RegExp("(\\d+)\\s*(?:x\\s*)?"+item.key.replace(" ","\\s+"));var m=t.match(re);if(m){found.push({name:item.name,price:item.price,qty:parseInt(m[1],10)});}else if(t.indexOf(item.key)!==-1){found.push({name:item.name,price:item.price,qty:1});}});return found;}
+function orderTotal(items){return items.reduce(function(s,i){return s+i.qty*i.price;},0);}
+function reply(text){var clean=text.trim();
+if(state.step==="order"){if(/appointment|booking|book/i.test(clean)){state.appointment=true;state.step="name";return "Sure, I can book your appointment. May I have your name please?";}
+var items=parseOrder(clean);if(!items.length){return "Sorry, I could not find that on the menu. Please try: Biryani Rs 350, Cold Drink Rs 100, Burger Rs 450, Pizza Rs 1,200, Fries Rs 200.\nFor example: \"2 biryani + cold drink\"";}
+state.items=items;state.total=orderTotal(items);state.step="name";var lines=items.map(function(i){return i.qty+" x "+i.name+" — Rs "+(i.qty*i.price);}).join("\n");return "Order noted:\n"+lines+"\nTotal: Rs "+state.total+"\n\nMay I have your name please?";}
+if(state.step==="name"){state.name=clean;state.step="phone";return "Thank you, "+state.name+". What is your phone number?";}
+if(state.step==="phone"){if(clean.replace(/\D/g,"").length<7){return "That phone number looks too short. Please enter a valid phone number.";}state.phone=clean;if(state.appointment){state.step="time";return "What day and time would you prefer for your appointment?";}state.step="address";return "And your delivery address please?";}
+if(state.step==="time"){state.address=clean;state.step="done";return "Appointment noted.\nName: "+state.name+"\nPhone: "+state.phone+"\nPreferred time: "+state.address+"\n\nThank you for calling. Type \"new order\" to start again.";}
+if(state.step==="address"){state.address=clean;state.step="done";var l2=state.items.map(function(i){return i.qty+" x "+i.name+" — Rs "+(i.qty*i.price);}).join("\n");return "Order complete.\n"+l2+"\nTotal: Rs "+state.total+"\nName: "+state.name+"\nPhone: "+state.phone+"\nAddress: "+state.address+"\n\nThank you for calling. Type \"new order\" to start again.";}
+if(/new order|again|restart/i.test(clean)){state={step:"order",items:[],total:0,name:"",phone:"",address:"",appointment:false};return "Sure! What would you like to order?";}
+return "Your order is complete. Type \"new order\" to start again.";}
+var chat=document.getElementById("chat");var input=document.getElementById("chatInput");
+var voiceStatus=document.getElementById("voiceStatus");var voiceOn=false;
+function speak(text){if(!voiceOn||!("speechSynthesis" in window))return;try{window.speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(text.replace(/\n/g,". "));u.lang="en-US";window.speechSynthesis.speak(u);}catch(e){}}
+function addMsg(text,who){var d=document.createElement("div");d.className="msg "+who;d.textContent=text;chat.appendChild(d);chat.scrollTop=chat.scrollHeight;if(who==="ai")speak(text);}
+function send(text){var v=(text!==undefined?text:input.value).trim();if(!v)return;addMsg(v,"user");input.value="";setTimeout(function(){addMsg(reply(v),"ai");},250);}
+document.getElementById("sendBtn").addEventListener("click",function(){send();});
+input.addEventListener("keydown",function(e){if(e.key==="Enter")send();});
+document.querySelectorAll(".chip").forEach(function(c){c.addEventListener("click",function(){send(c.getAttribute("data-send"));});});
+var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+document.getElementById("micBtn").addEventListener("click",function(){
+voiceOn=true;
+if(!SR){voiceStatus.textContent="Voice is not supported in this browser. Please type below — the receptionist will still reply.";return;}
+var rec=new SR();rec.lang="en-US";rec.interimResults=false;
+voiceStatus.textContent="Listening… please speak now.";
+rec.onresult=function(e){var said=e.results[0][0].transcript;voiceStatus.textContent="You said: "+said;send(said);};
+rec.onerror=function(){voiceStatus.textContent="Could not hear you. Please try again or type below.";};
+rec.onend=function(){if(voiceStatus.textContent.indexOf("Listening")===0)voiceStatus.textContent="";};
+try{rec.start();}catch(e){voiceStatus.textContent="Microphone could not start. Please type below.";}
+});
+addMsg("Assalam-o-Alaikum! Thank you for calling. I am your AI receptionist.\nWhat would you like to order? Menu: Biryani Rs 350, Cold Drink Rs 100, Burger Rs 450, Pizza Rs 1,200, Fries Rs 200.\nPress Speak to talk, or type below.","ai");
+document.getElementById("bookForm").addEventListener("submit",function(e){e.preventDefault();var name=document.getElementById("fName").value.trim();document.getElementById("formMsg").textContent="Thank you, "+name+"! Your setup request is noted. We will contact you soon. You can also email aibcshafqat@gmail.com";this.reset();});
+</script>
 </body>
 </html>

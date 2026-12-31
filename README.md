@@ -1,4 +1,4 @@
-# Blank HTML project
+# receptionist
 
 Built by **shafqat Ali** with CodeAIBC Studio.
 
